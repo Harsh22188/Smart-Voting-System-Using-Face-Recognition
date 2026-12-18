@@ -1,0 +1,8 @@
+opencv-contrib-python
+scikit-learn
+pywin32
+Pillow
+streamlit
+pandas
+plotly
+numpy
